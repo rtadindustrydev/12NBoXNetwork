@@ -1,0 +1,26 @@
+{
+  "model_path": null,
+  "model_provider": "ollama",
+  "model_name": "smollm2:135m",
+  "ollama_base_url": "http://127.0.0.1:11434",
+  "network_id": null,
+  "resource_mode": "BALANCED",
+  "memory_retention": {
+    "working": 2048,
+    "episodic": 10000,
+    "semantic": 10000,
+    "procedural": 2048,
+    "long_term": 10000,
+    "context": 4096,
+    "short_term": 2048,
+    "experience": 10000,
+    "error": 4096,
+    "capability": 2048
+  },
+  "resource_budget": {
+    "max_active_components": 4,
+    "max_cpu_percent": 80,
+    "max_ram_bytes": 536870912
+  },
+  "schema_version": 1
+}

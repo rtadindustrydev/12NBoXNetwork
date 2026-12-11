@@ -1,0 +1,3 @@
+add_library(nbox_box09_native STATIC contract.cpp)
+target_compile_features(nbox_box09_native PRIVATE cxx_std_17)
+target_link_libraries(nbox_box09_native PUBLIC nbox_message_contract)

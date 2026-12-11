@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "12 NBX Network Internal Message",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "network_id",
+    "source_box",
+    "target_box",
+    "message_type",
+    "payload",
+    "message_id",
+    "schema_version",
+    "created_at"
+  ],
+  "properties": {
+    "network_id": {"type": "string", "minLength": 1},
+    "source_box": {"type": "string", "minLength": 1},
+    "target_box": {"type": "string", "minLength": 1},
+    "message_type": {"type": "string", "minLength": 1},
+    "payload": {"type": "object"},
+    "message_id": {"type": "string", "minLength": 1},
+    "schema_version": {"enum": [1, 2]},
+    "created_at": {"type": "string", "format": "date-time"}
+  }
+}

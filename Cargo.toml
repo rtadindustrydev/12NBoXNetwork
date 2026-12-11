@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = [
+    "boxes/box01/rust",
+    "boxes/box02/rust",
+    "boxes/box03/rust",
+    "boxes/box04/rust",
+    "boxes/box05/rust",
+    "boxes/box06/rust",
+    "boxes/box07/rust",
+    "boxes/box08/rust",
+    "boxes/box09/rust",
+    "boxes/box10/rust",
+    "boxes/box11/rust",
+    "boxes/box12/rust",
+]

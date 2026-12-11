@@ -1,0 +1,9 @@
+[package]
+name = "nbox-box03"
+version = "0.1.0"
+edition = "2021"
+description = "12 NBX Network box03 Rust implementation"
+license = "Apache-2.0"
+
+[lib]
+path = "src/lib.rs"

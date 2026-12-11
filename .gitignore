@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Build files
+build/
+dist/
+target/
+*.o
+*.so
+*.a
+*.dll
+*.exe
+
+# IDE and system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Model files
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.bin
+
+memory/short_term/shared_state.json
